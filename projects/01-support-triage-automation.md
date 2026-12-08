@@ -1,6 +1,6 @@
 # Support triage automation
 
-**Context:** independent client work for a large online academy platform. I run the support queue alone, in Zendesk, and I designed this system, built it with AI coding assistants and operate it.
+**Context:** independent client work for a subscription-based digital product. I run the support queue alone, in Zendesk, and I designed this system, built it with AI coding assistants and operate it.
 
 **Status:** live. First scripts May 2026, current version live since 18 September 2026, new-ticket intake running every hour since 21 October 2026.
 
