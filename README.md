@@ -4,7 +4,7 @@ I design and run AI and automation systems for real customer and business operat
 
 The systems were designed by me and built with AI coding assistants (Claude Code). I defined the problems, rules and safety limits, reviewed results against real data, caught bugs, approved every live step, and I operate them day to day.
 
-The source code lives in private repositories, because it holds client and business data. This repository shows how each system works. Code walkthroughs are available on request in an interview.
+The source code lives in private repositories, because it holds client and business data. This repository shows how each system works, with one runnable [code sample](samples/draft-guardrail/). Code walkthroughs are available on request in an interview.
 
 Website: [aleksandragrechuta.com](https://aleksandragrechuta.com)
 
@@ -18,6 +18,10 @@ Website: [aleksandragrechuta.com](https://aleksandragrechuta.com)
 | [Website run by AI](projects/04-website-run-by-ai.md) | Shop rebuilt fully in code (own theme, custom blocks, six languages), approval-gated deploys, AI routines for site checks and blog drafts | Live |
 | [AI image production system](projects/05-ai-image-production.md) | Brand rules, product fact sheets and a tested prompt library so AI images never change the real product | In use |
 | [AI job-search assistant](projects/06-job-search-assistant.md) | Imports job alerts, reads each role and drafts applications limited to verified facts | Live |
+
+## Code sample
+
+[Checks on every AI-written email](samples/draft-guardrail/): a small, runnable piece of the outreach pipeline with its tests. Plain code checks each draft against the brand's banned words before a person sees it.
 
 ## How I build
 
